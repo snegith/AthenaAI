@@ -1,0 +1,32 @@
+How to run
+1. Environment
+
+cp .env.example .env
+# Set GROQ_API_KEY in .env (project root). Optionally set TAVILY_API_KEY.
+
+
+2. Backend (port 8000)
+
+cd "c:\Users\My PC\Desktop\mini projects\langchain_proj\backend"
+python -m venv .venv
+.venv\Scripts\activate          # Windows
+pip install -r requirements.txt
+uvicorn app.main:app --reload --port 8000
+
+
+
+
+3. Frontend (port 3000)
+
+cd "c:\Users\My PC\Desktop\mini projects\langchain_proj\frontend"
+npm install
+npm run dev
+
+Flow: choose difficulty, build mastery plan, study sources, click Ready for quiz, then submit answers.
+
+
+4. Tests
+
+
+cd "c:\Users\My PC\Desktop\mini projects\langchain_proj\backend"
+pytest -v
